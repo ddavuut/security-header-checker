@@ -1,0 +1,9 @@
+# add your urls below, one per line
+
+https://www.google.com
+https://www.github.com
+https://www.wikipedia.org
+https://www.cloudflare.com
+http://www.example.com
+https://owasp.org
+https://this-website-does-not-exist-xyz123.com
